@@ -20,7 +20,7 @@ The nightly rates are:
 
 Please tell Gerrit **until July 15** whether you need a room, which type, and for how many people (one or two).
 
-# Getting there
+## Getting there
 
 Ryanair offers direct connections between Stansted and Leipzig/Halle. STN→LEJ on Sept. 4 departs at 19:15 and arrives at 21:55. LEJ→STN departs at 22:20 on Sept. 6 and arrives at 23:05. Fares start at £ 12.99 per flight (as at June 27).
 
@@ -28,9 +28,9 @@ There are train connections from Frankfurt (also from FRA airport), Munich or Ha
 
 There are flights to one of the Berlin airports from which you reach Leipzig within 2 hours by train, car, or bus. For example, Easyjet serves Schönefeld (SXF) or Tegel (TXL) from Paris CDG and Orly, respectively, from Copenhagen, Luton, Gatwick, Bristol, Manchester and many other airports. 
 
-You can get to Leipzig by train entirely (unless departing from Australia, America, or Africa). It takes a bit more than 9 hours from London St Pancras, 7.5 hours from Amsterdam, and 7 hours from Brussels or Paris.
+You can get to Leipzig by train entirely (unless departing from Australia, America, or Africa). It takes a bit more than 9 hours from London St Pancras, 8 hours from Łódź, 7.5 hours from Amsterdam, and 7 hours from Brussels or Paris.
 
-# Culture
+## Culture
 
 The Gewandhaus orchestra is one of the leading orchestras of the world. There is a [concert on Thursday Sept. 6](https://www.gewandhausorchester.de/nc/en/schedule/d/2018-09-06/). Please let Gerrit know whether you are interested in tickets and how much you are willing to pay (up to € 62, with decent seats starting at € 21).
 
