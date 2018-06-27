@@ -24,9 +24,11 @@ Please tell Gerrit **until July 15** whether you need a room, which type, and fo
 
 Ryanair offers direct connections between Stansted and Leipzig/Halle. STN→LEJ on Sept. 4 departs at 19:15 and arrives at 21:55. LEJ→STN departs at 22:20 on Sept. 6 and arrives at 23:05. Fares start at £ 12.99 per flight (as at June 27).
 
-There are train connections from Frankfurt (also from FRA airport), Munich or Hamburg that take less than 3.5 hours.
+There are train connections from Frankfurt (also from FRA airport), Munich or Hamburg that take less than 3.5 hours. You can get from Prague to Leipzig by car in 2.5 hours, by bus in 3 to 3.5 hours, or by train via Dresden in 4 hours. 
 
 There are flights to one of the Berlin airports from which you reach Leipzig within 2 hours by train, car, or bus. For example, Easyjet serves Schönefeld (SXF) or Tegel (TXL) from Paris CDG and Orly, respectively, from Copenhagen, Luton, Gatwick, Bristol, Manchester and many other airports. 
+
+You can get to Leipzig by train entirely (unless departing from Australia, America, or Africa). It takes a bit more than 9 hours from London St Pancras, 7.5 hours from Amsterdam, and 7 hours from Brussels or Paris.
 
 # Culture
 
