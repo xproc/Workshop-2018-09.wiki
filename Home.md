@@ -28,7 +28,7 @@ There are train connections from Frankfurt (also from FRA airport), Munich or Ha
 
 There are flights to one of the Berlin airports from which you reach Leipzig within 2 hours by train, car, or bus. For example, Easyjet serves Schönefeld (SXF) or Tegel (TXL) from Paris CDG and Orly, respectively, from Copenhagen, Luton, Gatwick, Bristol, Manchester and many other airports. 
 
-You can get to Leipzig by train entirely (unless departing from Australia, America, or Africa). It takes a bit more than 9 hours from London St Pancras, 8 hours from Łódź, 7.5 hours from Amsterdam, and 7 hours from Brussels or Paris.
+You can get to Leipzig by train entirely (unless departing from Australia, America, or Africa). It takes a bit more than 9 hours from London St Pancras, 8 hours from Łódź or Copenhagen, 7.5 hours from Amsterdam, and 7 hours from Brussels, Paris, or Vienna.
 
 ## Culture
 
