@@ -1,5 +1,7 @@
 There will be an XProc Community Group meeting in Leipzig on Sept. 5 & 6, 2018. 
 
+See also: [attendees](https://github.com/xproc/Workshop-2018-09/wiki/Attendees).
+
 ## Venue
 
 It will be hosted by [le-tex publishing services GmbH](https://www.le-tex.de/en/) at their premises, Weißenfelser Str. 84, 04229 Leipzig, Germany. See [map](https://goo.gl/maps/f8vSiPuQfEL2). It is a 6-minute walk from there to the suggested hotel:
