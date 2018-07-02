@@ -5,3 +5,4 @@ Please add your name below if you're planning to attend.
 * Gerrit Imsieke
 * Ari Nordström
 * David Maus
+* Erik Siegel
