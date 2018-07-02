@@ -4,3 +4,4 @@ Please add your name below if you're planning to attend.
 * Achim Berndzen
 * Gerrit Imsieke
 * Ari Nordström
+* David Maus
