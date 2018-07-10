@@ -6,3 +6,4 @@ Please add your name below if you're planning to attend.
 * Ari Nordström
 * David Maus
 * Erik Siegel
+* Geert Bormans 
