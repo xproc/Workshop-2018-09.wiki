@@ -7,3 +7,6 @@ Please add your name below if you're planning to attend.
 * David Maus
 * Erik Siegel
 * Geert Bormans 
+* Martin Kraetke
+* Fränze Gramsch
+* Jim Fuller
