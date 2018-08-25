@@ -10,3 +10,4 @@ Please add your name below if you're planning to attend.
 * Martin Kraetke
 * Fränze Gramsch
 * Jim Fuller
+* Hans Hübner (Sept. 5 only)
