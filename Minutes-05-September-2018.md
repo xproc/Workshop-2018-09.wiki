@@ -87,3 +87,46 @@ application/octet-stream, the content should be written out without
 change. For other content-types, the results are
 implementation-defined.
 
+## [#333](https://github.com/xproc/3.0-specification/issues/333) Granularity of static errors
+
+This is a late-stage editorial task.
+
+## [#340](https://github.com/xproc/3.0-specification/issues/340) Formalize "injecting" trace information into a pipeline
+
+Deferred.
+
+## [#342](https://github.com/xproc/3.0-specification/issues/342) Granularity of XD- and XC-type errors
+
+This is also a late-stage editorial task.
+
+## [#371](https://github.com/xproc/3.0-specification/issues/371) Nodes as document-properties and p:document-properties-document()
+
+Some discussion of authoring freedom: it’s my map I should be able to
+put anything I want in the map.
+
+The counter-argument for usability is the convenience function that
+lets someone convert maps with strings into maps with QNames.
+
+Consensus: we’ll leave maps as map(xs:QName,item()*). Leaving the issue
+open because there is still places where we’ve got map(xs:QName,item()).
+
+## [#388](https://github.com/xproc/3.0-specification/issues/388) Attributes and options with map value
+
+Need to add this to the spec. Need to make it clear that they aren’t AVTs
+but they are evaluated as expressions. This applies to the options on
+user-defined steps that have an “as” attribute.
+
+## [#399](https://github.com/xproc/3.0-specification/issues/399) Document the various flavors of cast-content-type
+
+We should come back to this tomorrow if there’s time.
+
+## [#427](https://github.com/xproc/3.0-specification/issues/427) Option "serialization" on p:output is not inline with current discussion
+
+The serialization map needs to be map(xs:QName,item()*).
+
+## [#428](https://github.com/xproc/3.0-specification/issues/428) Option "serialization" on p:output for atomic steps
+
+After discussion, consensus: We should have two declarations (stanzas)
+for p:declare-step, one for pipelines and one for atomic steps. We
+should restrict what can occur on p:output in the atomic step case.
+
