@@ -173,3 +173,16 @@ context item from the default readable port.
 
 Achim suggests a pipe attribute on p:document and p:inline to specify
 a different port. It did not garner support.
+
+## [#508](https://github.com/xproc/3.0-specification/issues/508) @expand-text of descendants of (implicit) inlines
+
+Much discussion of a number of competing requirements:
+
+* Inheriting the [p:]expand-text behavior
+* Toggling expand text on-and-off within a p:inline
+* Constructing pipeline documents in p:inline
+
+Consensus: [p:]expand-text just controls the expand text feature;
+it has no effect within p:inline; if you want to toggle expansion
+on and off within a p:inline, use p:inline-expand text which isn’t
+allowed anywhere else and can’t be quoted.
