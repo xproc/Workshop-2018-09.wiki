@@ -130,3 +130,20 @@ After discussion, consensus: We should have two declarations (stanzas)
 for p:declare-step, one for pipelines and one for atomic steps. We
 should restrict what can occur on p:output in the atomic step case.
 
+## [#451](https://github.com/xproc/3.0-specification/issues/451) Introduce a file system path → URI normalization function?
+
+Some discussion of what to use for the base URI in the relative case.
+The “current working directory” would perhaps be best, but it’s not a
+universal concept. Using the static base URI is more common, but less
+useful.
+
+Added examples to the issue:
+
+* `c:\path\to\file` => `file:/c:/path/to/file`
+* `\\hostname\path\to\file` => `file://///hostname/path/to/file`
+
+It also escapes some characters, resolves `../`, collapses multiple
+slashes, etc.
+
+Next step: someone write up the details of the spec.
+
