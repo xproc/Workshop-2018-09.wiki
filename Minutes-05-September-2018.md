@@ -147,3 +147,29 @@ slashes, etc.
 
 Next step: someone write up the details of the spec.
 
+## [#471](https://github.com/xproc/3.0-specification/issues/471) Note the possibility of different rules for step signatures
+
+Nothing controversial here, really, but needs to be written up.
+
+Some discussion of how this works; there’s a separate static analysis
+phase, etc. It’s a subprocess of some kind.
+
+## [#473](https://github.com/xproc/3.0-specification/issues/473) Scoping of static variables and options
+
+From discussion this morning, they have lexical scopes and you cannot
+shadow static variables, even with a non-static variable.
+
+## [#482](https://github.com/xproc/3.0-specification/issues/482) Describe context node for p:document and p:inline
+
+Discussion about whether or not AVTs and TVTs should have access
+to a context node through the default readable port.
+
+Some discussion about removing the rule that says that primary output
+ports have to be connected.
+
+Proposal: remove the restriction that primary output ports must
+be connected. Simultaneously say that AVTs and TVTs get their
+context item from the default readable port.
+
+Achim suggests a pipe attribute on p:document and p:inline to specify
+a different port. It did not garner support.
