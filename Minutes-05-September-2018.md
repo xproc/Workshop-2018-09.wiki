@@ -206,3 +206,10 @@ declaration can never be DTD valid.
 
 We need to say more about how the magic of document properties works.
 How implementations keep track of properties is implementation-dependent.
+
+## [#526](https://github.com/xproc/3.0-specification/issues/526) Current expand-text attribute refers to TVTs but not AVTs
+
+Need to expand the description of expand-text to say that it applies
+to both TVTs and AVTs but *only* within a p:inline.
+
+Consensus is to keep the name [p:]expand-text and p:inline-expand-text
