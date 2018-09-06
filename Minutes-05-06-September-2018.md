@@ -245,6 +245,8 @@ Notes:
 
 Follow Adam’s lead from http://expath.github.io/expath-cg/specs/http-client-2/
 
-### p:cast-content-type
+# Adjourned
 
+A big thank you to Gerrit and [le tex](https://www.le-tex.de/en/index.html)
+for hosting us!
 
