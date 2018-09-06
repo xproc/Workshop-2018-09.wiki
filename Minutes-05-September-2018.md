@@ -195,3 +195,14 @@ a validating parser. Remove the “if it contains a doctype” condition.
 Perhaps add a note saying that a document without a doctype
 declaration can never be DTD valid.
 
+## [#511](https://github.com/xproc/3.0-specification/issues/511) We need to say more about p:document-properties (and friends)
+
+* If the item isn’t a document, then it’s properties are empty.
+* If the document came from an XPath expression, then the processor
+  <rfc2119>should</rfc2119> provide the base-uri and content-type
+  properties.
+* If a document is put in a variable, that <rfc2119>should</rfc2119>
+  still work.
+
+We need to say more about how the magic of document properties works.
+How implementations keep track of properties is implementation-dependent.
