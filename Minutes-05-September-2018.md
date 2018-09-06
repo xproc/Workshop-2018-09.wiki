@@ -184,7 +184,7 @@ Much discussion of a number of competing requirements:
 
 Consensus: [p:]expand-text just controls the expand text feature;
 it has no effect within p:inline; if you want to toggle expansion
-on and off within a p:inline, use p:inline-expand text which isn’t
+on and off within a p:inline, use p:inline-expand-text which isn’t
 allowed anywhere else and can’t be quoted.
 
 ## [#512](https://github.com/xproc/3.0-specification/issues/512) DTD-Validation with no designated grammar
