@@ -186,3 +186,12 @@ Consensus: [p:]expand-text just controls the expand text feature;
 it has no effect within p:inline; if you want to toggle expansion
 on and off within a p:inline, use p:inline-expand text which isn’t
 allowed anywhere else and can’t be quoted.
+
+## [#512](https://github.com/xproc/3.0-specification/issues/512) DTD-Validation with no designated grammar
+
+Consensus: the proposal is correcgt; turning on dtd-validation enables
+a validating parser. Remove the “if it contains a doctype” condition.
+
+Perhaps add a note saying that a document without a doctype
+declaration can never be DTD valid.
+
